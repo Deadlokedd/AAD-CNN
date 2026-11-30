@@ -1,6 +1,5 @@
 *.pdf
 files/
-data/
 *.pt
 
 # Byte-compiled / optimized / DLL files

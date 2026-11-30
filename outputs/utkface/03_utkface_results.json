@@ -1,0 +1,230 @@
+[
+  {
+    "name": "03a_template_4k",
+    "params": 343698,
+    "train_samples": 4000,
+    "epochs": 10,
+    "elapsed_seconds": 724.8871324062347,
+    "final_train_acc": 0.9985,
+    "best_val_acc": 0.857,
+    "best_epoch": 5,
+    "utk_val_metrics": {
+      "accuracy": 0.857,
+      "precision_macro": 0.8569785769428719,
+      "recall_macro": 0.8560908697117005,
+      "f1_macro": 0.8564481868301752
+    },
+    "faces_test_metrics": {
+      "accuracy": 0.8175675675675675,
+      "precision_macro": 0.8203574975173784,
+      "recall_macro": 0.8025131282820706,
+      "f1_macro": 0.8080230602930579,
+      "per_class": {
+        "Men": {
+          "precision": 0.8301886792452831,
+          "recall": 0.7096774193548387,
+          "f1": 0.7652173913043478,
+          "support": 62
+        },
+        "Women": {
+          "precision": 0.8105263157894737,
+          "recall": 0.8953488372093024,
+          "f1": 0.850828729281768,
+          "support": 86
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          18
+        ],
+        [
+          9,
+          77
+        ]
+      ]
+    },
+    "utk_test_metrics": {
+      "accuracy": 0.8465,
+      "precision_macro": 0.8462022184548705,
+      "recall_macro": 0.8458491761723701,
+      "f1_macro": 0.8460084203799579,
+      "per_class": {
+        "Men": {
+          "precision": 0.8510838831291234,
+          "recall": 0.8583650190114068,
+          "f1": 0.8547089446284903,
+          "support": 1052
+        },
+        "Women": {
+          "precision": 0.8413205537806177,
+          "recall": 0.8333333333333334,
+          "f1": 0.8373078961314255,
+          "support": 948
+        }
+      },
+      "confusion_matrix": [
+        [
+          903,
+          149
+        ],
+        [
+          158,
+          790
+        ]
+      ]
+    }
+  },
+  {
+    "name": "03b_fastdeep_4k",
+    "params": 710034,
+    "train_samples": 4000,
+    "epochs": 15,
+    "elapsed_seconds": 629.9980661869049,
+    "final_train_acc": 0.92675,
+    "best_val_acc": 0.8835,
+    "best_epoch": 15,
+    "utk_val_metrics": {
+      "accuracy": 0.8835,
+      "precision_macro": 0.883646451942401,
+      "recall_macro": 0.8826366495002487,
+      "f1_macro": 0.8830431372549019
+    },
+    "faces_test_metrics": {
+      "accuracy": 0.9324324324324325,
+      "precision_macro": 0.9428684003152088,
+      "recall_macro": 0.9216054013503376,
+      "f1_macro": 0.9291187739463602,
+      "per_class": {
+        "Men": {
+          "precision": 0.9814814814814815,
+          "recall": 0.8548387096774194,
+          "f1": 0.9137931034482759,
+          "support": 62
+        },
+        "Women": {
+          "precision": 0.9042553191489362,
+          "recall": 0.9883720930232558,
+          "f1": 0.9444444444444444,
+          "support": 86
+        }
+      },
+      "confusion_matrix": [
+        [
+          53,
+          9
+        ],
+        [
+          1,
+          85
+        ]
+      ]
+    },
+    "utk_test_metrics": {
+      "accuracy": 0.8765,
+      "precision_macro": 0.8763142653814845,
+      "recall_macro": 0.8759305161155765,
+      "f1_macro": 0.8761044945728,
+      "per_class": {
+        "Men": {
+          "precision": 0.879359095193214,
+          "recall": 0.8868821292775665,
+          "f1": 0.8831045906294368,
+          "support": 1052
+        },
+        "Women": {
+          "precision": 0.873269435569755,
+          "recall": 0.8649789029535865,
+          "f1": 0.8691043985161632,
+          "support": 948
+        }
+      },
+      "confusion_matrix": [
+        [
+          933,
+          119
+        ],
+        [
+          128,
+          820
+        ]
+      ]
+    }
+  },
+  {
+    "name": "03c_fastdeep_full_19k",
+    "params": 710034,
+    "train_samples": 19409,
+    "epochs": 14,
+    "elapsed_seconds": 2447.9426398277283,
+    "final_train_acc": 0.9368849502807975,
+    "best_val_acc": 0.921,
+    "best_epoch": 11,
+    "utk_val_metrics": {
+      "accuracy": 0.921,
+      "precision_macro": 0.920668296528075,
+      "recall_macro": 0.9216722016332162,
+      "f1_macro": 0.9209031063052239
+    },
+    "faces_test_metrics": {
+      "accuracy": 0.9459459459459459,
+      "precision_macro": 0.9574468085106382,
+      "recall_macro": 0.935483870967742,
+      "f1_macro": 0.9432950191570881,
+      "per_class": {
+        "Men": {
+          "precision": 1.0,
+          "recall": 0.8709677419354839,
+          "f1": 0.9310344827586207,
+          "support": 62
+        },
+        "Women": {
+          "precision": 0.9148936170212766,
+          "recall": 1.0,
+          "f1": 0.9555555555555556,
+          "support": 86
+        }
+      },
+      "confusion_matrix": [
+        [
+          54,
+          8
+        ],
+        [
+          0,
+          86
+        ]
+      ]
+    },
+    "utk_test_metrics": {
+      "accuracy": 0.9215,
+      "precision_macro": 0.9211145057583832,
+      "recall_macro": 0.9216782179012049,
+      "f1_macro": 0.921344241935092,
+      "per_class": {
+        "Men": {
+          "precision": 0.9315332690453231,
+          "recall": 0.9182509505703422,
+          "f1": 0.9248444231689804,
+          "support": 1052
+        },
+        "Women": {
+          "precision": 0.9106957424714434,
+          "recall": 0.9251054852320675,
+          "f1": 0.9178440607012036,
+          "support": 948
+        }
+      },
+      "confusion_matrix": [
+        [
+          966,
+          86
+        ],
+        [
+          71,
+          877
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "faces_test": {
+    "accuracy": 0.9459459459459459,
+    "precision_macro": 0.9574468085106382,
+    "recall_macro": 0.935483870967742,
+    "f1_macro": 0.9432950191570881,
+    "per_class": {
+      "Men": {
+        "precision": 1.0,
+        "recall": 0.8709677419354839,
+        "f1": 0.9310344827586207,
+        "support": 62
+      },
+      "Women": {
+        "precision": 0.9148936170212766,
+        "recall": 1.0,
+        "f1": 0.9555555555555556,
+        "support": 86
+      }
+    },
+    "confusion_matrix": [
+      [
+        54,
+        8
+      ],
+      [
+        0,
+        86
+      ]
+    ]
+  },
+  "utk_test": {
+    "accuracy": 0.9215,
+    "precision_macro": 0.9211145057583832,
+    "recall_macro": 0.9216782179012049,
+    "f1_macro": 0.921344241935092,
+    "per_class": {
+      "Men": {
+        "precision": 0.9315332690453231,
+        "recall": 0.9182509505703422,
+        "f1": 0.9248444231689804,
+        "support": 1052
+      },
+      "Women": {
+        "precision": 0.9106957424714434,
+        "recall": 0.9251054852320675,
+        "f1": 0.9178440607012036,
+        "support": 948
+      }
+    },
+    "confusion_matrix": [
+      [
+        966,
+        86
+      ],
+      [
+        71,
+        877
+      ]
+    ]
+  },
+  "faces_test_hash_disjoint": {
+    "count": 141,
+    "accuracy": 0.9432624113475178,
+    "precision_macro": 0.9565217391304348,
+    "recall_macro": 0.9298245614035088,
+    "f1_macro": 0.9395368782161235
+  },
+  "utk_test_hash_disjoint": {
+    "count": 1945,
+    "accuracy": 0.9208226221079692,
+    "precision_macro": 0.9205311540228134,
+    "recall_macro": 0.9209864980548046,
+    "f1_macro": 0.9207109306836759
+  },
+  "utk_test_by_age": {
+    "0-5 (Infants)": {
+      "count": 227,
+      "accuracy": 0.6607929515418502
+    },
+    "6-17 (Youth)": {
+      "count": 138,
+      "accuracy": 0.8043478260869565
+    },
+    "18-30 (Young Adult)": {
+      "count": 625,
+      "accuracy": 0.9696
+    },
+    "31-60 (Adult)": {
+      "count": 777,
+      "accuracy": 0.9781209781209781
+    },
+    "61+ (Senior)": {
+      "count": 233,
+      "accuracy": 0.927038626609442
+    }
+  }
+}
